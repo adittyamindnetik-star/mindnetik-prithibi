@@ -1,4 +1,4 @@
-# PRITHIBI 3.0
+# PROKRITI
 
 Mindnetik — National Environment Intelligence System. Unofficial interactive concept for Bangladesh's Ministry of Environment, Forest and Climate Change.
 
